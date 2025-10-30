@@ -18,4 +18,4 @@ Este é um jogo divertido e simples, no estilo "Whac-a-Mole", inspirado no filme
 
 Você pode jogar o jogo através do seguinte link:
 
-[Clique aqui]()
+[Clique aqui](https://detona-ralph-jogo-ten.vercel.app/)
